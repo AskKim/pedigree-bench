@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-bench",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Working bench route, queue cards, quick-add modal, treatment preset chips, and session helpers for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
