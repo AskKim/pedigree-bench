@@ -30,7 +30,7 @@ import {
   SkipForward,
   Sparkles,
 } from 'lucide-react';
-import { resolveAnimalAgeBadge } from '../../domain/ageBadge';
+import { resolveAnimalAgeBadge } from '@askkim/pedigree-host/domain/ageBadge';
 import {
   describeRepeatLastTemplate,
   type BenchLastEntryTemplate,
@@ -40,20 +40,20 @@ import {
   buildWithdrawalByAnimalMap,
   evaluateCageAssignmentCapacityWarning,
   evaluateSpeciesCagesOccupancy,
-} from '../../domain/alerts';
+} from '@askkim/pedigree-host/domain/alerts';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import { OLD_BODY_CONDITION_NOTE } from '../../domain/bodyConditionScale';
-import { formatReadableDate, formatSexForSpecies, formatWeight, type WeightUnit } from '../../domain/models';
+import { OLD_BODY_CONDITION_NOTE } from '@askkim/pedigree-host/domain/bodyConditionScale';
+import { formatReadableDate, formatSexForSpecies, formatWeight, type WeightUnit } from '@askkim/pedigree-host/domain/models';
 import {
   formatWeightInputValue,
   getWeightInputError,
   getWeightInputMeta,
-} from '../../domain/models/weightInput';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+} from '@askkim/pedigree-host/domain/models/weightInput';
+import { useAsyncSubmitLock } from '@askkim/pedigree-host/utils/useAsyncSubmitLock';
 import type { WeightDeltaSummary } from '../../domain/benchSession';
 import { useActionNotice } from '@utils/useActionNotice';
-import { ActionNotice } from '../ActionNotice';
-import { WeightField } from '../WeightUnitSelect';
+import { ActionNotice } from '@askkim/pedigree-host/components/ActionNotice';
+import { WeightField } from '@askkim/pedigree-host/components/WeightUnitSelect';
 import { benchAvatarCode, BUTTON_PROPS, ICON_PROPS } from './benchHelpers';
 import { CLASSES } from './benchClasses';
 

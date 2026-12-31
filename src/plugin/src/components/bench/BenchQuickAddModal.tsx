@@ -12,7 +12,7 @@
 
 import React, { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Check, Plus, Sparkles, X } from 'lucide-react';
-import type { AnimalSaveDraft } from '../../domain/animalConflicts';
+import type { AnimalSaveDraft } from '@askkim/pedigree-host/domain/animalConflicts';
 import {
   formatReadableDate,
   formatSexForSpecies,
@@ -27,22 +27,22 @@ import {
   type CageLocation,
   type SpeciesProfile,
   type WeightUnit,
-} from '../../domain/models';
-import { buildLittermateDraft } from '../../domain/cloneLittermateDraft';
+} from '@askkim/pedigree-host/domain/models';
+import { buildLittermateDraft } from '@askkim/pedigree-host/domain/cloneLittermateDraft';
 import {
   getWeightInputError,
   getWeightInputMeta,
   parseWeightInputToGrams,
-} from '../../domain/models/weightInput';
-import { WeightField } from '../WeightUnitSelect';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
-import { useAccessibleDialog } from '@utils/useAccessibleDialog';
-import { breedSuggestionsForSpecies } from '../../domain/arbaBreeds';
-import { BreedPicker } from '../BreedPicker';
-import { NextTattooChip } from '../common/NextTattooChip';
-import { DuplicateAnimalHint } from '../common/DuplicateAnimalHint';
-import { findSimilarExistingAnimals } from '../../domain/duplicateAnimalHint';
-import { SampleParentWarning, isSampleParentId } from '../SampleParentWarning';
+} from '@askkim/pedigree-host/domain/models/weightInput';
+import { WeightField } from '@askkim/pedigree-host/components/WeightUnitSelect';
+import { useAsyncSubmitLock } from '@askkim/pedigree-host/utils/useAsyncSubmitLock';
+import { useAccessibleDialog } from '@askkim/pedigree-host/utils/useAccessibleDialog';
+import { breedSuggestionsForSpecies } from '@askkim/pedigree-host/domain/arbaBreeds';
+import { BreedPicker } from '@askkim/pedigree-host/components/BreedPicker';
+import { NextTattooChip } from '@askkim/pedigree-host/components/common/NextTattooChip';
+import { DuplicateAnimalHint } from '@askkim/pedigree-host/components/common/DuplicateAnimalHint';
+import { findSimilarExistingAnimals } from '@askkim/pedigree-host/domain/duplicateAnimalHint';
+import { SampleParentWarning, isSampleParentId } from '@askkim/pedigree-host/components/SampleParentWarning';
 
 const FIELD_LABEL_CLASS = 'block text-xs font-medium text-[var(--workspace-muted)] mb-1';
 const FIELD_INPUT_CLASS = 'w-full min-h-[48px] px-3 py-2 rounded-xl bg-[var(--workspace-canvas)] border border-[var(--workspace-border)] text-sm';

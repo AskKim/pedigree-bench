@@ -14,7 +14,7 @@ import type { Dispatch, SetStateAction } from 'react';
 import { Plus } from 'lucide-react';
 import { BENCH_SECTION_ALL, type BenchStatusFilter } from '../../domain/bench';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import type { AnimalSaveDraft } from '../../domain/animalConflicts';
+import type { AnimalSaveDraft } from '@askkim/pedigree-host/domain/animalConflicts';
 import { CLASSES } from './benchClasses';
 import { ICON_PROPS, BUTTON_PROPS } from './benchHelpers';
 

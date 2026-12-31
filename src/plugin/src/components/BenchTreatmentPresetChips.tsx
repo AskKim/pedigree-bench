@@ -8,7 +8,7 @@
  * Loads the species' saved treatment presets and joins the chosen preset's medication, dose, route and withdrawal days into the form text.
  */
 import { useEffect, useState } from 'react';
-import type { TreatmentPreset } from '../domain/treatmentPresets';
+import type { TreatmentPreset } from '@askkim/pedigree-host/domain/treatmentPresets';
 
 interface Props {
   species: string;

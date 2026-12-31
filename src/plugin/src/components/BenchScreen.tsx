@@ -15,14 +15,14 @@
 
 import { type ComponentProps, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { isAppRouteEnabled } from '@app/ModuleHider';
-import { lazyNamedRoute } from '@utils/lazyRoute';
-import { resolveAnimalAgeBadge } from '../domain/ageBadge';
+import { lazyNamedRoute } from '@askkim/pedigree-host/utils/lazyRoute';
+import { resolveAnimalAgeBadge } from '@askkim/pedigree-host/domain/ageBadge';
 import { useUndoToast } from '../hooks/useUndoToast';
 import type {
   BenchCommitUndoToken,
   BenchRevertResult,
 } from '../hooks/workspaceStore/useCareLogActions';
-import { UndoToastBanner } from './common/UndoToastBanner';
+import { UndoToastBanner } from '@askkim/pedigree-host/components/common/UndoToastBanner';
 import {
   clearBenchSession,
   computeWeightDeltaSummary,
@@ -36,8 +36,8 @@ import {
   buildWithdrawalByAnimalMap,
   evaluateCageAssignmentCapacityWarning,
   evaluateSpeciesCagesOccupancy,
-} from '../domain/alerts';
-import type { AnimalSaveDraft } from '../domain/animalConflicts';
+} from '@askkim/pedigree-host/domain/alerts';
+import type { AnimalSaveDraft } from '@askkim/pedigree-host/domain/animalConflicts';
 import {
   BENCH_SECTION_ALL,
   BENCH_SECTION_UNASSIGNED,
@@ -57,14 +57,14 @@ import {
   todayDateIso,
   type WeightUnit,
   type WorkspaceSettings,
-} from '../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 import {
   getWeightInputError,
   getWeightInputMeta,
   parseWeightInputToGrams,
-} from '../domain/models/weightInput';
+} from '@askkim/pedigree-host/domain/models/weightInput';
 import type { ActiveSpeciesData } from '../hooks/workspaceStore/storeFacades';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/pedigree-host/utils/useAsyncSubmitLock';
 import { useActionNotice } from '@utils/useActionNotice';
 import { localSaveNotice } from '../app/localSaveNotice';
 import { useSpeciesReset } from '../hooks/useSpeciesReset';
@@ -73,8 +73,8 @@ import { renderBenchHeaderSection } from './bench/BenchHeaderSection';
 import { renderBenchEmptyQueue } from './bench/BenchEmptyQueue';
 import { renderBenchEntryCard } from './bench/BenchEntryCard';
 import { renderBenchQueueList } from './bench/BenchQueueList';
-import { listHerdBreeds } from './herd/herdSelectors';
-import { evaluateBatchWeightDrafts, type BatchWeightEvaluation } from '../domain/batchWeightDrafts';
+import { listHerdBreeds } from '@askkim/pedigree-host/components/herd/herdSelectors';
+import { evaluateBatchWeightDrafts, type BatchWeightEvaluation } from '@askkim/pedigree-host/domain/batchWeightDrafts';
 
 type BenchViewMode = 'cards' | 'table';
 interface BenchTableDraftValues {

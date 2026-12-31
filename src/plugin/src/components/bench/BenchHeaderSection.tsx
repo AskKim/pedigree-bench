@@ -18,7 +18,7 @@ import {
   saveBenchSession,
   type BenchLastEntryTemplate,
 } from '../../domain/benchSession';
-import { BackControl } from '../BackControl';
+import { BackControl } from '@askkim/pedigree-host/components/BackControl';
 import {
   BENCH_SECTION_ALL,
   BENCH_SECTION_UNASSIGNED,
@@ -31,10 +31,10 @@ import {
   getSpeciesIdentifierLabels,
   resolveSpeciesHerdView,
   todayDateIso,
-} from '../../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
-import type { AnimalSaveDraft } from '../../domain/animalConflicts';
-import { listHerdBreeds } from '../herd/herdSelectors';
+import type { AnimalSaveDraft } from '@askkim/pedigree-host/domain/animalConflicts';
+import { listHerdBreeds } from '@askkim/pedigree-host/components/herd/herdSelectors';
 import { useActionNotice } from '@utils/useActionNotice';
 import { FOCUS_MODES, ICON_PROPS, BUTTON_PROPS } from './benchHelpers';
 import { CLASSES } from './benchClasses';

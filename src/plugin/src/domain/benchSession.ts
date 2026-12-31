@@ -9,7 +9,7 @@
  * calls are wrapped in `try/catch` so private browsing or full quota never crashes the screen.
  */
 
-import { isValidYmdIso, type CareLog, type WeightUnit } from './models';
+import { isValidYmdIso, type CareLog, type WeightUnit } from '@askkim/pedigree-host/domain/models';
 import { GRAMS_PER_OUNCE } from '@engine/primitives/weightUnits';
 
 export interface BenchLastEntryTemplate {

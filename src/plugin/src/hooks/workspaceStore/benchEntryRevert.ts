@@ -7,12 +7,12 @@
  *
  * Lazy Bench-entry revert action, loaded only when Undo is pressed on a Bench save. `revertBenchEntryAction` checks every created care log and animal `_rev` from `BenchCommitUndoToken`, then deletes the logs, restores weight and cage, records outbox ops and reloads through `runMutation`.
  */
-import type { Animal } from '../../domain/models';
+import type { Animal } from '@askkim/pedigree-host/domain/models';
 import {
   createOutboxOperation,
   diffEntityFieldsToOperations,
   type SyncOperation,
-} from '../../domain/syncOutbox';
+} from '@askkim/pedigree-host/domain/syncOutbox';
 import { getAdjustedNowIsoUtc } from '../../storage/storageProtection';
 import { runMutation } from './slicePorts';
 import type { CareLogActionDeps, BenchCommitUndoToken, BenchRevertResult } from './useCareLogActions';

@@ -13,8 +13,8 @@
 import type { RefObject } from 'react';
 import { Check } from 'lucide-react';
 import { buildBenchQueue } from '../../domain/bench';
-import { formatSexForSpecies, formatWeight, type WeightUnit } from '../../domain/models';
-import { hasVeryLongWord } from '../../utils/browserUiHelpers';
+import { formatSexForSpecies, formatWeight, type WeightUnit } from '@askkim/pedigree-host/domain/models';
+import { hasVeryLongWord } from '@askkim/pedigree-host/utils/browserUiHelpers';
 import type { ActiveSpeciesData } from '../../hooks/workspaceStore/storeFacades';
 import { CLASSES } from './benchClasses';
 import { ICON_PROPS, BUTTON_PROPS } from './benchHelpers';

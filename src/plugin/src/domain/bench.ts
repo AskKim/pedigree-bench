@@ -15,13 +15,13 @@
  * into clean `CareLog` records and `Animal` updates ready for atomic persistence.
  */
 
-import { isCageOccupyingAnimal, normalizeCageLabelKey } from './alerts';
-import { foldSearchText } from './inputSanitization';
+import { isCageOccupyingAnimal, normalizeCageLabelKey } from '@askkim/pedigree-host/domain/alerts';
+import { foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   BodyConditionScale,
   NEW_BODY_CONDITION_SCALE,
   resolveBodyConditionScale,
-} from './bodyConditionScale';
+} from '@askkim/pedigree-host/domain/bodyConditionScale';
 import {
   Animal,
   CageLocation,
@@ -31,8 +31,8 @@ import {
   nowIsoUtc,
   todayDateIso,
   YMD_DATE,
-} from './models';
-import { bumpRecordRevision } from './syncOutbox';
+} from '@askkim/pedigree-host/domain/models';
+import { bumpRecordRevision } from '@askkim/pedigree-host/domain/syncOutbox';
 
 export type BenchFocusMode = 'all' | 'weight' | 'bcs' | 'nail_trim' | 'cage_move';
 
